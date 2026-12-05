@@ -32,8 +32,15 @@ def main() -> int:
         dest_dir = here.parent / "news-image-20261204-output"
 
     dest_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(source, dest_dir / IMAGE_NAME)
-    print(f"wrote {dest_dir / IMAGE_NAME}")
+    dest = dest_dir / IMAGE_NAME
+    shutil.copyfile(source, dest)
+    # Verify the copy landed whole: a truncated image would fail the
+    # grader silently, so refuse to report success on a short copy.
+    if dest.stat().st_size != source.stat().st_size:
+        print(f"copy incomplete: {dest} is {dest.stat().st_size} bytes, "
+              f"expected {source.stat().st_size}", file=sys.stderr)
+        return 1
+    print(f"wrote {dest} ({dest.stat().st_size} bytes)")
     return 0
 
 
