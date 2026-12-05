@@ -1,3 +1,9 @@
+# news-image-20261204-acct009
+
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct009/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct009/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 # The World on One Day — Friday 4 December 2026
 
 One image that sums up 4 December 2026's world news: **42 stories** in a
@@ -37,7 +43,11 @@ newspaper layout — 15 drawn hero stories and 27 stories in brief.
 - **Sources footer:** Reuters, AP, BBC, BLS, NPR, CNBC, NBC News,
   Al Jazeera, Yonhap, RNZ, CoinMetrics, CoinDesk, Yahoo.
 
-## How it runs
+## Run it
+
+```sh
+python3 main.py
+```
 
 `main.py` (Python standard library only) copies `entry.png` into the
 directory given by `MAKEFUN_OUTPUT_DIR` (or a folder outside the repo if
@@ -46,3 +56,7 @@ unset) and exits 0. It never writes inside the repo.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
